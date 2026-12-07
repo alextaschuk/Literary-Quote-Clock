@@ -635,8 +635,8 @@ As I find quotes in the books I read in my free time, I add them to the CSV file
 | God Emperor of Dune            | Frank Herbert        | 10                    |
 | Heretics of Dune               | Frank Herbert        | 11                    |
 | Chapterhouse: Dune             | Frank Herbert        | 6                     |
-| Augustus                       | John Williams        | 7                     |
-|                                | Total                | 333                   |
+| Augustus                       | John Williams        | 8                     |
+|                                | Total                | 334                   |
 
 - *Note*: Some quotes contain more than one time string, so the third column represents the total quotes used from each book, not the number of unique quotes.
 
