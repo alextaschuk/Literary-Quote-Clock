@@ -28,22 +28,11 @@ Since this repository is set up to work as a clock for Kindles and other e-paper
     
     - _Note:_ Don't include the `--recursive` flag! This is only necessary for IT8951 screens.
 
-2. Configure a virtual environment within the cloned repo.
-
-    First, `cd` into the cloned repo and initialize a venv:
+2. Configure a virtual environment within the cloned repo and install the clock's necessary packages. `cd` into the local repo and run:
 
     ```sh
     python3 -m venv venv
-    ```
-    
-    Then, activate the venv:
-    ```sh
     source venv/bin/activate
-    ```
-    
-    Lastly, install the clock's necessary packages:
-    
-    ```sh
     pip install -r requirements.txt
     ```
 
